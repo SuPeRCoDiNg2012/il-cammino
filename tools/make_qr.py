@@ -17,11 +17,15 @@ qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT
 qr.add_data(URL)
 qr.make(fit=True)
 
-img = qr.make_image(fill_color="black", back_color="white").convert("RGB")
-size = 2048
-img = img.resize((size, size), resample=0)
+# dimensione finale multipla esatta dei moduli (nessun ridimensionamento: moduli tutti uguali)
+mods = qr.modules_count + 2 * 4
+box = 2048 // mods
+qr2 = qrcode.QRCode(version=qr.version, error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=box, border=4)
+qr2.add_data(URL)
+qr2.make(fit=False)
+img = qr2.make_image(fill_color="black", back_color="white").convert("RGB")
 img.save(os.path.join(OUT, "qr.png"), optimize=True)
-print("scritto", os.path.join(OUT, "qr.png"), img.size, "->", URL)
+print("scritto", os.path.join(OUT, "qr.png"), img.size, "moduli", mods, "box", box, "->", URL)
 
 svg = qr.make_image(image_factory=qrcode.image.svg.SvgPathImage)
 svg.save(os.path.join(OUT, "qr.svg"))

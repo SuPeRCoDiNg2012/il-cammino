@@ -27,7 +27,7 @@ assets/
   foto/full/        15 foto 1920x1080 (lightbox)
   img/              hero, poster trailer, copertine, og, favicon
   video/            trailer_720.mp4 (trailer incorporato)
-  qr/               qr.png (2048 px) e qr.svg
+  qr/               qr.png (2035 px) e qr.svg
 tools/make_qr.py    rigenera il QR con l'indirizzo definitivo
 ```
 
@@ -64,7 +64,7 @@ Appena gli ID sono presenti:
 
 ## QR code per poster e foto stampate
 
-- File pronti: `assets/qr/qr.png` (2048×2048) e `assets/qr/qr.svg` (vettoriale, per la stampa).
+- File pronti: `assets/qr/qr.png` (2035×2035) e `assets/qr/qr.svg` (vettoriale, per la stampa).
 - Per rigenerarli con l'indirizzo definitivo:
 
 ```bash
