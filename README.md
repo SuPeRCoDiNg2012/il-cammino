@@ -33,17 +33,15 @@ tools/make_qr.py    rigenera il QR con l'indirizzo definitivo
 
 ## Pubblicare su Vercel
 
+Il sito è pubblicato su Vercel all'indirizzo ufficiale: **https://il-camino-nine.vercel.app/**
+
+Per un nuovo deploy:
+
 1. Su [vercel.com/new](https://vercel.com/new) scegli **Import Git Repository** e seleziona `il-cammino`.
 2. Framework Preset: **Other**. Build Command: vuoto. Output Directory: `.` (radice). Install Command: vuoto.
 3. Premi **Deploy**. Non servono variabili d'ambiente: è un sito statico.
 
-Dopo il deploy controlla l'indirizzo assegnato da Vercel (di solito `https://il-cammino.vercel.app`).
-Se è diverso, aggiorna l'indirizzo in questi punti:
-
-- `assets/js/config.js` → `siteUrl`
-- `assets/css` non serve
-- `index.html` → tag `canonical`, `og:url`, `og:image`
-- rigenera il QR: `python tools/make_qr.py https://nuovo-indirizzo.vercel.app`
+Se un giorno cambia l'indirizzo, aggiornalo in `assets/js/config.js` (`siteUrl`), nei tag `canonical`, `og:url`, `og:image` di `index.html`, e rigenera il QR con `python tools/make_qr.py <nuovo-indirizzo>`.
 
 ## Dopo il caricamento su YouTube
 
@@ -70,7 +68,7 @@ Appena gli ID sono presenti:
 - Per rigenerarli con l'indirizzo definitivo:
 
 ```bash
-python tools/make_qr.py https://il-cammino.vercel.app
+python tools/make_qr.py https://il-camino-nine.vercel.app
 ```
 
 Servono `pip install qrcode pillow`. Il QR ha il bordo bianco di sicurezza: stampalo su fondo chiaro o dentro un riquadro bianco.

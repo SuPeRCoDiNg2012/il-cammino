@@ -7,7 +7,7 @@
    ===================================================================== */
 window.CAMMINO_CONFIG = {
   // Indirizzo pubblico del sito (usato per il QR e per i link social).
-  siteUrl: "https://il-cammino.vercel.app",
+  siteUrl: "https://il-camino-nine.vercel.app",
 
   youtube: {
     trailer: "",
