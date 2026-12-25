@@ -179,6 +179,7 @@ section[id], main[id] { scroll-margin-top: 72px; }
 .tag { font-size: 10.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); font-weight: 400; }
 .film-body h3 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.55rem, 2.4vw, 2rem); line-height: 1.15; }
 .film-body p:not(.tag) { color: var(--muted); font-size: 15px; margin-bottom: 8px; }
+.film-body p.film-note { color: var(--gold); font-size: 13.5px; letter-spacing: .01em; margin-top: -4px; }
 .film-body .btn { margin-top: auto; }
 .soon {
   display: inline-block; padding: 10px 18px; border-radius: 999px;

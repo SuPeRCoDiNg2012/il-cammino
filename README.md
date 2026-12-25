@@ -6,7 +6,7 @@ Contenuto della pagina:
 
 - **Hero** con fotogramma del film e titolo.
 - **Trailer incorporato** (video locale 720p, funziona senza YouTube).
-- **Il film**: versione poetica (12:58) e versione cronologica (12:28), con link a YouTube.
+- **Il film**: versione poetica (14:39, nuovo export 4K leggero per YouTube) e versione cronologica (12:28), con link a YouTube.
 - **Percorso**: mappa del viaggio da León a Santiago (SVG) e le 13 tappe con date e chilometri.
 - **Capitoli**: prologo, dieci capitoli e crediti (con link al minuto esatto su YouTube).
 - **15 fotografie** fermo immagine del film, con ingrandimento (lightbox).
